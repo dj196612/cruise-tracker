@@ -316,7 +316,7 @@
 
   function reset() {
     document.querySelectorAll("#cruiseLines input, #ports input").forEach(x => x.checked = true);
-    els.passengers.value = "1";
+    els.passengers.value = "2";
     els.cabin.value = "cheapest";
     if (els.farePackage) els.farePackage.value = "standard";
     els.minNights.value = "1";
